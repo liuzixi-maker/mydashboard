@@ -1,4 +1,6 @@
 import { CheckIcon, ClockIcon } from '@heroicons/react/24/outline';
+// clsx is a utility for writing CSS classes in JSX
+// 可以帮助我们更方便的切换类名
 import clsx from 'clsx';
 
 export default function InvoiceStatus({ status }: { status: string }) {
